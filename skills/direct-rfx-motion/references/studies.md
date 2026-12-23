@@ -18,13 +18,40 @@ Waktu di bawah menunjukkan sampel frame, bukan daftar titik cut. Nama pendek mer
 
 **Uji parallax.** Tempatkan tiga penanda pada 0,3 m, 1 m dan 4 m. Geser kamera 2 cm ke kanan tanpa rotasi. Pada 20 mm dengan lebar gate 20,25 mm dan 1080 px, penanda diam bergeser ke kiri sekitar 71, 21 dan 5 px. Gunakan rumus pergeseran = translasi × focal length × lebar piksel / (kedalaman × lebar gate). Samakan unit translasi dan kedalaman. Ulangi dengan properti final. Bila semua tepi bergeser sama, cek parenting, posisi dan hasil flatten.
 
-## Pilih alat sesuai pekerjaan
+## Alur kerja Blender dan EffectCraft
 
-- **[Blender](https://www.blender.org/)** untuk geometri, rig, simulasi, cahaya, kamera utama, bayangan dan kontak nyata. Keluarkan beauty serta matte yang dibutuhkan. Gunakan sekuens PNG transparan untuk pertukaran sederhana. Cek alpha, warna, fps dan nomor frame saat diimpor.
-- **[EffectCraft](https://github.com/storytold/effectcraft)** untuk menyusun layer, menata teks dan mengedit kurva kecepatan secara visual. Status alpha saat ditinjau. Sebelum produksi, uji 2–3 detik yang memuat font sesungguhnya, matte, blur dan transparansi. Simpan, buka ulang lalu bandingkan preview dan ekspor. Catat versi. Jika hasil berbeda, render bagian rapuh di sumber. Jangan menjanjikan pertukaran proyek AE yang sempurna.
-- **[Remotion](https://www.remotion.dev/)** untuk komposisi React, variasi harga dari data, bahasa, rasio dan render berulang. Kunci versi data dan font. Uji nominal terpanjang, label kosong dan angka desimal. Hindari memindahkan kamera hero yang sudah selesai ke alat kedua.
+### Siapkan aset di Blender
 
-Tetapkan satu pemilik gerak tiap elemen. Setelah parallax dirender di Blender, jangan mengulangi dorongan kamera untuk semua layer di compositor. Selaraskan titik awal dengan satu penanda sinkron dan cocokan frame kontak. Baca lisensi versi yang dipakai untuk penggunaan komersial.
+1. Gunakan [Blender](https://www.blender.org/) untuk membuat model pada ukuran nyata. Pisahkan bagian yang perlu dianimasikan secara mandiri. Untuk mixer, pisahkan panel, perangkat keras, fader aktif, indikator dan jari. Gabungkan komponen diam bila tidak mengganggu oklusi.
+2. Tempatkan titik putar pada poros mekanis atau sendi. Catat satuan, orientasi sumbu, posisi awal dan nama model. Pertahankan acuan ini saat mengekspor ulang.
+3. Pertahankan bentuk tiga dimensi, ketebalan, sisi belakang, normal dan UV. Uji tekstur pada sudut kamera paling ekstrem. Hindari menanam bayangan benda bergerak atau pantulan yang harus berubah ke dalam tekstur statis. Jika sebagian cahaya disimpan ke tekstur, periksa apakah pencahayaan berlipat atau terlihat menempel saat sudut berubah.
+4. Simpan sumber statis yang bisa diedit. Ekspor GLB tanpa animasi shot. Uji model yang paling sulit sebelum mengekspor semuanya. Ukur kebutuhan memori dan waktu preview. Kurangi detail yang tidak terlihat dan pakai ulang aset identik bila perlu.
+
+### Susun adegan di EffectCraft
+
+1. Buat komposisi [EffectCraft](https://github.com/storytold/effectcraft) dengan rasio, resolusi, fps dan durasi sesuai brief. Pilih Advanced 3D untuk model GLB. Catat versi yang benar-benar dipakai.
+2. Impor GLB sebagai layer model. Cocokkan skala dengan benda yang ukurannya diketahui. Periksa arah gerak, pivot, UV, transparansi dan urutan kedalaman. Pasang kamera utama di sini. Lakukan uji parallax dengan translasi menyamping.
+3. Tandai antisipasi, kontak, tekanan, aksi utama, pelepasan dan jeda baca. Buat keyframe pada layer terkait. Susun kurva kecepatan dan lintasan dengan Graph Editor. Pilih jumlah keyframe secukupnya agar timing mudah direvisi.
+4. Atur perpindahan fokus, pantulan, bayangan kontak dan animasi lampu mengikuti aksi. Periksa detail pada frame sebelum, tepat saat, dan setelah kontak. Bila ujung jari berbayang ganda, bandingkan hasil dengan shutter lebih pendek, jumlah sampel berbeda atau motion blur dimatikan pada layer bermasalah.
+5. Pisahkan teks yang perlu direvisi dari model, kaca dan efek akhir. Simpan VO, musik, ambience dan foley di trek sendiri. Cocokkan bunyi kontak dengan marker visual. Kunci materi yang telah disetujui.
+6. Gunakan preview setengah atau seperempat resolusi untuk menyusun timing. Periksa fokus, tepi, tekstur dan huruf pada resolusi penuh. Ekspor master langsung dari EffectCraft pada ukuran yang disepakati.
+
+### Contoh teruji dari MIC 2 V2
+
+Blender 4.3.2 menyimpan aset statis. EffectCraft 0.27.0 menjalankan komposisi 1080 × 1920, 30 fps, 3 detik. Contoh ini memakai 90 frame bernomor 0–89. Gunakan angkanya hanya untuk mempelajari ritme shot ini.
+
+| Frame | Peristiwa | Yang diperiksa |
+|---|---|---|
+| 17–23 | Telunjuk menyentuh dan menekan cap | Bunyi sentuhan tepat waktu. Fader masih diam |
+| 25–59 | Fader bergerak 55 mm hingga 0 dB | Ujung jari tetap menempel. Bayangan mengikuti cap |
+| 62–73 | Jari terangkat dan fokus berpindah ke garis nol | Jari lain mengikuti dengan jeda. Angka terbaca |
+| 74–89 | Penanda tetap pada nol | Tidak ada lompatan atau pantulan yang menutup angka |
+
+Pada contoh ini, setiap jari memiliki transformasi terpisah dan telunjuk berubah skala sedikit saat menekan. Pose ruasnya tetap. Jika shot membutuhkan sendi yang menekuk sendiri, siapkan segmen berpivot di Blender, lalu uji hubungan induk–anak dan kontrol rotasi di EffectCraft. Periksa sambungan agar tidak terbuka ketika jari menekuk.
+
+### Serahkan proyek yang dapat disunting
+
+Sertakan `.ecproj`, sumber `.blend`, model, tekstur eksternal bila ada, audio dan lisensi yang diperlukan. Gunakan jalur relatif. Ekstrak paket ke folder baru dan pastikan media dimuat tanpa bergantung pada folder kerja lama. Pada salinan, geser satu keyframe dan pastikan timing bisa diubah tanpa membuka Blender. Bandingkan satu frame hasil ekspor dengan komposisi. Verifikasi durasi, jumlah frame, resolusi dan sinkronisasi audio.
 
 ## Karakter dan interaksi
 
@@ -35,6 +62,6 @@ Gunakan hanya modul yang dibutuhkan shot. Periksa halaman proyek, versi, lisensi
 | [Humanoit](https://github.com/azakhary/humanoit) | Perlu membentuk wajah dan menyesuaikan pakaian di browser | Simpan proyek yang dapat diedit sebelum ekspor GLB atau OBJ. Uji siluet tiga perempat, lipatan bahu dan penetrasi kain saat pose berubah. Cek LICENSES.md untuk komponen lain. |
 | [charbaby](https://github.com/directed-games/charbaby) | Perlu prototipe karakter ber-rig dari foto berizin | Eksperimental. Periksa kebutuhan komputasi dan platform sebelum memilih jalur lokal. Cek putaran model, bobot deformasi, bahu, rahang dan siku sebelum animasi. Jangan asumsikan struktur rig cocok. |
 | [Mesh2Hair](https://github.com/vibegameengine/mesh-2-hair) | Rambut sculpt tampak seperti helm pada close-up | Periksa format GLB masukan, pemisahan kulit dan dukungan WebGPU. Uji groom Alembic .abc pada kulit kepala. Periksa skala, akar menempel, arah helai, tabrakan dan gerak susulan. |
-| [Handcraft](https://github.com/kevintngo/handcraft) | Butuh acuan genggaman, tekan, lepas dan interaksi jari | Pilih gerak dari 64 animasi. Periksa versi Blender atau gunakan GLB dengan tangan referensi. Retarget pergelangan dan jari, cocokkan ukuran prop serta event kontak. Dari 60 ke 30 fps, ubah berdasarkan waktu. Event 0,6 detik tetap 0,6 detik. |
+| [Handcraft](https://github.com/kevintngo/handcraft) | Butuh acuan genggaman, tekan, lepas dan interaksi jari | Pilih gerak dari 64 animasi. Periksa versi Blender atau gunakan GLB dengan tangan referensi. Pelajari gerak pergelangan dan jari lalu atur ulang timing kontak di EffectCraft sesuai ukuran prop. Dari 60 ke 30 fps, ubah berdasarkan waktu. Event 0,6 detik tetap 0,6 detik. |
 
 Untuk tangan yang menyentuh benda, tandai awal sentuh, kompresi, perpindahan beban dan lepas. Kunci titik genggam saat prop ikut tangan. Periksa dari kamera final dan samping. Saat jari melepas, beri bobot pada benda dan selisih waktu antarjari. Jika shot hanya butuh jari, prioritaskan rig tangan dan permukaan yang disentuh.
