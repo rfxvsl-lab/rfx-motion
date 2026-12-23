@@ -1,6 +1,12 @@
 <p align="center"><img src="assets/banner.svg" alt="RFX Motion" width="100%"></p>
 
 <p align="center">
+  <img src="assets/cat.svg" width="150" alt="Kucing kameramen">
+  <img src="assets/key.svg" width="150" alt="Kunci RFX">
+  <img src="assets/robot.svg" width="150" alt="Robot sutradara">
+</p>
+
+<p align="center">
   <b>Skill menyutradarai animasi 3D, motion graphics, iklan produk, dan video sinematik untuk AI agent.</b><br>
   Kamera terukur · gerak sebab-akibat · tipografi manual · suara yang tahu kapan diam.
 </p>
@@ -11,7 +17,12 @@
   <img src="https://img.shields.io/badge/agents-Codex%20%C2%B7%20Claude%20%C2%B7%20Cursor-3aa655?style=for-the-badge" alt="agents">
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
+
+<table>
+<tr>
+<td width="180"><img src="assets/cat.svg" width="170" alt="Kucing kameramen"></td>
+<td>
 
 ## ⚡ Pasang dalam 10 detik
 
@@ -33,6 +44,16 @@ npx github:rfxvsl-lab/rfx-motion cursor
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<table>
+<tr>
+<td>
+
 ## 🎬 Pakai
 
 Di agent mana pun, panggil skill-nya pakai tag favoritmu:
@@ -43,7 +64,19 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | `@` | `@direct-rfx-motion kritik animasi ini` | mention file/skill |
 | `/` | `/direct-rfx-motion storyboard prewedding` | slash command |
 
+</td>
+<td width="180"><img src="assets/robot.svg" width="170" alt="Robot sutradara"></td>
+</tr>
+</table>
+
 <p align="center"><img src="assets/frames.svg" alt="Antisipasi aksi kontak diam" width="100%"></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<table>
+<tr>
+<td width="180"><img src="assets/key.svg" width="170" alt="Kunci RFX"></td>
+<td>
 
 ## 🧭 Cara skill ini bekerja
 
@@ -53,6 +86,12 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 4. **Tipografi manual** — grid, baseline, kerning, satu ciri khas. Teks ditempel = gagal.
 5. **Frame jujur** — antisipasi, aksi, kontak, diam. Tanpa Easy Ease seragam.
 6. **Suara tahu diri** — klik tepat saat kontak, whoosh seperlunya, hening disisakan.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## 📦 Isi skill
 
@@ -64,6 +103,10 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | `scripts/lens.py` | Hitung bidang pandang dan toleransi fokus |
 | `agents/openai.yaml` | Metadata Codex/OpenAI |
 
+<table>
+<tr>
+<td>
+
 ## 🚫 Yang ditolak skill ini
 
 - Kamera cuma memperbesar poster
@@ -73,6 +116,17 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 - Klaim palsu tanpa sumber
 - Bunyi "tuing" dan swish di setiap cut
 
----
+</td>
+<td width="180"><img src="assets/cat.svg" width="170" alt="Kucing kameramen"></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="assets/robot.svg" width="120" alt="Robot">
+  <img src="assets/cat.svg" width="120" alt="Kucing">
+  <img src="assets/key.svg" width="120" alt="Kunci">
+</p>
 
 <p align="center"><i>Direct the shot. Earn the movement.</i><br><b>RFX Visual</b> · Malang</p>
+
+<img src="assets/wave.svg" width="100%" alt="">

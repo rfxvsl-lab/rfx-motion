@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60">
+<line x1="40" y1="30" x2="1160" y2="30" stroke="#d7edfd" stroke-width="6" stroke-linecap="round"/>
+<line x1="40" y1="30" x2="1160" y2="30" stroke="#ffd21f" stroke-width="6" stroke-linecap="round" stroke-dasharray="60 1060">
+<animate attributeName="stroke-dashoffset" values="0;-1120" dur="3.5s" repeatCount="indefinite"/></line>
+<circle cx="600" cy="30" r="13" fill="#102a43"><animate attributeName="r" values="13;17;13" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="30" r="5" fill="#ffd21f"/>
+</svg>

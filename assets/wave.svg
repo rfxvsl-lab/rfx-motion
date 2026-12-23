@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+<path d="M0 80 Q150 30 300 80 T600 80 T900 80 T1200 80 V140 H0Z" fill="#7ed957">
+<animate attributeName="d" values="M0 80 Q150 30 300 80 T600 80 T900 80 T1200 80 V140 H0Z;M0 70 Q150 110 300 70 T600 70 T900 70 T1200 70 V140 H0Z;M0 80 Q150 30 300 80 T600 80 T900 80 T1200 80 V140 H0Z" dur="5s" repeatCount="indefinite"/></path>
+<path d="M0 108 Q200 66 400 108 T800 108 T1200 108 V140 H0Z" fill="#3aa655" opacity=".9">
+<animate attributeName="d" values="M0 108 Q200 66 400 108 T800 108 T1200 108 V140 H0Z;M0 98 Q200 130 400 98 T800 98 T1200 98 V140 H0Z;M0 108 Q200 66 400 108 T800 108 T1200 108 V140 H0Z" dur="7s" repeatCount="indefinite"/></path>
+<circle r="9" fill="#ffd21f" stroke="#102a43" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M40 70 Q600 10 1160 70"/></circle>
+</svg>

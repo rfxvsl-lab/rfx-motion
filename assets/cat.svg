@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2.4s" repeatCount="indefinite"/>
+<path d="M55 78 L42 30 L86 52Z" fill="#102a43"/><path d="M165 78 L178 30 L134 52Z" fill="#102a43"/>
+<path d="M58 70 L50 42 L78 56Z" fill="#ffd21f"/><path d="M162 70 L170 42 L142 56Z" fill="#ffd21f"/>
+<circle cx="110" cy="112" r="68" fill="#102a43"/>
+<circle cx="84" cy="104" r="13" fill="#fff"/><circle cx="136" cy="104" r="13" fill="#fff"/>
+<circle cx="86" cy="106" r="6" fill="#102a43"><animate attributeName="cx" values="82;90;82" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="138" cy="106" r="6" fill="#102a43"><animate attributeName="cx" values="134;142;134" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M98 132 Q110 142 122 132" stroke="#ffd21f" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8">
+<path d="M28 118 H58"/><path d="M32 136 L60 130"/><path d="M192 118 H162"/><path d="M188 136 L160 130"/></g>
+<rect x="78" y="168" width="64" height="30" rx="10" fill="#ffd21f"/>
+<circle cx="110" cy="183" r="9" fill="#102a43"><animate attributeName="r" values="9;11;9" dur="1.6s" repeatCount="indefinite"/></circle>
+</g></svg>

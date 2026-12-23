@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<g><animateTransform attributeName="transform" type="rotate" values="-4 110 110;4 110 110;-4 110 110" dur="3.2s" repeatCount="indefinite"/>
+<line x1="110" y1="28" x2="110" y2="56" stroke="#102a43" stroke-width="6" stroke-linecap="round"/>
+<circle cx="110" cy="22" r="11" fill="#ffd21f"><animate attributeName="r" values="11;14;11" dur="1.4s" repeatCount="indefinite"/></circle>
+<rect x="42" y="56" width="136" height="104" rx="30" fill="#d7edfd" stroke="#102a43" stroke-width="6"/>
+<rect x="62" y="82" width="96" height="48" rx="22" fill="#102a43"/>
+<circle cx="90" cy="106" r="9" fill="#7ed957"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="130" cy="106" r="9" fill="#7ed957"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M92 144 Q110 154 128 144" stroke="#102a43" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="108" r="14" fill="#ffd21f"/><circle cx="186" cy="108" r="14" fill="#ffd21f"/>
+<path d="M70 186 Q110 168 150 186" stroke="#3aa655" stroke-width="8" fill="none" stroke-linecap="round"/>
+</g></svg>
