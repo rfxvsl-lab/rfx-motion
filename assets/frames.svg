@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
+<rect width="1200" height="180" rx="28" fill="#102a43"/>
+<g font-family="Arial,sans-serif" fill="#ffffff" text-anchor="middle">
+<text x="600" y="44" font-size="24" font-weight="bold">Antisipasi → Aksi → Kontak → Diam</text>
+</g>
+<g>
+<rect x="80" y="70" width="220" height="70" rx="16" fill="#1d5c8a"><animate attributeName="opacity" values="1;.45;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="350" y="70" width="220" height="70" rx="16" fill="#3aa655"><animate attributeName="opacity" values=".45;1;.45" dur="4s" begin="1s" repeatCount="indefinite"/></rect>
+<rect x="620" y="70" width="220" height="70" rx="16" fill="#ffd21f"><animate attributeName="opacity" values=".45;1;.45" dur="4s" begin="2s" repeatCount="indefinite"/></rect>
+<rect x="890" y="70" width="220" height="70" rx="16" fill="#ffffff"><animate attributeName="opacity" values=".45;1;.45" dur="4s" begin="3s" repeatCount="indefinite"/></rect>
+<g font-family="Arial,sans-serif" font-size="22" text-anchor="middle">
+<text x="190" y="112" fill="#fff">f08 antisipasi</text><text x="460" y="112" fill="#fff">f24 aksi</text>
+<text x="730" y="112" fill="#102a43">f32 kontak</text><text x="1000" y="112" fill="#102a43">f40–59 diam</text>
+</g></g>
+<circle r="8" fill="#ffd21f"><animateMotion dur="4s" repeatCount="indefinite" path="M80 158 H1120"/></circle>
+</svg>

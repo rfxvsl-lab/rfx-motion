@@ -1,24 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7edfd"/><stop offset="1" stop-color="#f4fbff"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd21f"/><stop offset="1" stop-color="#ffb703"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset=".6" stop-color="#d7edfd"/><stop offset="1" stop-color="#f4fbff"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe45e"/><stop offset="1" stop-color="#ffb703"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#102a43"/><stop offset=".5" stop-color="#1d5c8a"/><stop offset="1" stop-color="#102a43"/><animate attributeName="x1" values="0;.4;0" dur="6s" repeatCount="indefinite"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
 </defs>
-<rect width="1200" height="360" rx="36" fill="url(#sky)"/>
-<circle cx="1050" cy="70" r="34" fill="url(#gold)"><animate attributeName="cy" values="70;58;70" dur="5s" repeatCount="indefinite"/></circle>
-<g fill="#ffffff" opacity=".9">
-<ellipse cx="180" cy="80" rx="90" ry="26"><animate attributeName="cx" values="180;230;180" dur="9s" repeatCount="indefinite"/></ellipse>
-<ellipse cx="900" cy="120" rx="110" ry="30"><animate attributeName="cx" values="900;850;900" dur="11s" repeatCount="indefinite"/></ellipse>
+<rect width="1200" height="420" rx="40" fill="url(#sky)"/>
+<g opacity=".35" stroke="#ffffff" stroke-width="2">
+<path d="M0 90 H1200"><animate attributeName="opacity" values=".2;.5;.2" dur="4s" repeatCount="indefinite"/></path>
+<path d="M0 180 H1200"/><path d="M0 270 H1200"/>
 </g>
-<path d="M0 300 Q300 220 600 290 T1200 280 V360 H0Z" fill="#7ed957" opacity=".85">
-<animate attributeName="d" values="M0 300 Q300 220 600 290 T1200 280 V360 H0Z;M0 290 Q300 240 600 280 T1200 295 V360 H0Z;M0 300 Q300 220 600 290 T1200 280 V360 H0Z" dur="7s" repeatCount="indefinite"/></path>
-<path d="M0 330 Q400 270 800 320 T1200 315 V360 H0Z" fill="#3aa655"/>
-<g font-family="Georgia,serif" fill="#102a43">
-<text x="600" y="150" font-size="84" font-weight="bold" text-anchor="middle">RFX Motion</text>
-<text x="600" y="205" font-size="30" text-anchor="middle" fill="#33566e">Direct the shot. Earn the movement.</text>
+<circle cx="1060" cy="76" r="42" fill="url(#gold)"><animate attributeName="cy" values="76;60;76" dur="5s" repeatCount="indefinite"/><animate attributeName="r" values="42;46;42" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="1060" cy="76" r="62" fill="none" stroke="#ffd21f" stroke-width="3" stroke-dasharray="10 14" opacity=".8">
+<animateTransform attributeName="transform" type="rotate" from="0 1060 76" to="360 1060 76" dur="14s" repeatCount="indefinite"/></circle>
+<g fill="#ffffff">
+<g opacity=".95"><ellipse cx="170" cy="84" rx="96" ry="28"/><ellipse cx="230" cy="70" rx="64" ry="24"/><animateTransform attributeName="transform" type="translate" values="0 0;60 0;0 0" dur="10s" repeatCount="indefinite"/></g>
+<g opacity=".85"><ellipse cx="880" cy="132" rx="118" ry="32"/><ellipse cx="950" cy="116" rx="70" ry="26"/><animateTransform attributeName="transform" type="translate" values="0 0;-70 0;0 0" dur="12s" repeatCount="indefinite"/></g>
+<g opacity=".7"><ellipse cx="520" cy="58" rx="72" ry="20"/><animateTransform attributeName="transform" type="translate" values="0 0;44 0;0 0" dur="8s" repeatCount="indefinite"/></g>
 </g>
-<g font-family="Arial,sans-serif" font-size="20" fill="#102a43">
-<rect x="430" y="235" width="340" height="44" rx="22" fill="#ffffff"/>
-<text x="600" y="264" text-anchor="middle">npx github:rfxvsl-lab/rfx-motion</text>
+<g stroke="#102a43" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M300 110 q14 -12 28 0 q14 -12 28 0"><animateTransform attributeName="transform" type="translate" values="0 0;90 -18;0 0" dur="7s" repeatCount="indefinite"/></path>
+<path d="M760 84 q11 -10 22 0 q11 -10 22 0"><animateTransform attributeName="transform" type="translate" values="0 0;-70 14;0 0" dur="9s" repeatCount="indefinite"/></path>
 </g>
-<circle r="7" fill="#ffd21f"><animateMotion dur="6s" repeatCount="indefinite" path="M120 260 Q600 120 1080 260"/></circle>
+<path d="M0 330 Q280 250 580 318 T1200 308 V420 H0Z" fill="#7ed957" opacity=".9">
+<animate attributeName="d" values="M0 330 Q280 250 580 318 T1200 308 V420 H0Z;M0 318 Q280 272 580 306 T1200 326 V420 H0Z;M0 330 Q280 250 580 318 T1200 308 V420 H0Z" dur="7s" repeatCount="indefinite"/></path>
+<path d="M0 368 Q400 306 800 356 T1200 350 V420 H0Z" fill="#3aa655">
+<animate attributeName="d" values="M0 368 Q400 306 800 356 T1200 350 V420 H0Z;M0 356 Q400 326 800 346 T1200 364 V420 H0Z;M0 368 Q400 306 800 356 T1200 350 V420 H0Z" dur="9s" repeatCount="indefinite"/></path>
+<g>
+<path id="arc" d="M90 300 Q600 90 1110 300" fill="none" stroke="#ffd21f" stroke-width="3" stroke-dasharray="4 12" opacity=".9">
+<animate attributeName="stroke-dashoffset" values="0;-160" dur="3s" repeatCount="indefinite"/></path>
+<circle r="10" fill="url(#gold)" stroke="#102a43" stroke-width="3"><animateMotion dur="6s" repeatCount="indefinite" path="M90 300 Q600 90 1110 300"/></circle>
+<circle r="6" fill="#ffffff" stroke="#102a43" stroke-width="2"><animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M90 300 Q600 90 1110 300"/></circle>
+</g>
+<g font-family="Georgia,serif" text-anchor="middle">
+<text x="600" y="168" font-size="96" font-weight="bold" fill="url(#ink)">RFX Motion
+<animate attributeName="y" values="168;160;168" dur="5s" repeatCount="indefinite"/></text>
+<text x="600" y="222" font-size="31" fill="#33566e">Direct the shot. Earn the movement.</text>
+</g>
+<g font-family="Arial,sans-serif">
+<rect x="390" y="252" width="420" height="50" rx="25" fill="#102a43"/>
+<text x="600" y="284" font-size="21" fill="#ffffff" text-anchor="middle">npx github:rfxvsl-lab/rfx-motion</text>
+<g font-size="17" fill="#102a43" text-anchor="middle">
+<rect x="300" y="322" width="130" height="36" rx="18" fill="#ffffff" opacity=".92"/><text x="365" y="345">$ skill</text>
+<rect x="535" y="322" width="130" height="36" rx="18" fill="#ffd21f"/><text x="600" y="345">@ mention</text>
+<rect x="770" y="322" width="130" height="36" rx="18" fill="#ffffff" opacity=".92"/><text x="835" y="345">/ command</text>
+</g></g>
+<g fill="#ffd21f">
+<circle cx="140" cy="200" r="5"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1020" cy="220" r="6"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="300" r="4"><animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="320" r="5"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+</g>
 </svg>
