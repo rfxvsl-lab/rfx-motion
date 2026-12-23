@@ -1,0 +1,4 @@
+interface:
+  display_name: "RFX Motion Direction"
+  short_description: "Arahkan kamera, gerak 3D, tipografi dan suara"
+  default_prompt: "Gunakan $direct-rfx-motion untuk merancang shot dan menguji kamera, gerak, tipografi serta suara sebelum render."
