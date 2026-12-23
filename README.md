@@ -8,7 +8,8 @@
 
 <p align="center">
   <b>Skill menyutradarai animasi 3D, motion graphics, iklan produk, dan video sinematik untuk AI agent.</b><br>
-  Kamera terukur · gerak sebab-akibat · tipografi manual · suara yang tahu kapan diam.
+  Kamera terukur · gerak sebab-akibat · tipografi manual · suara yang tahu kapan diam.<br>
+  Edisi 03 menambah sistem produksi berulang: pengukuran referensi · STYLE.md per klien · template terkunci · QA hook-first · cek pra-posting terukur.
 </p>
 
 <p align="center">
@@ -98,8 +99,8 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | File | Isi |
 |---|---|
 | `SKILL.md` | Alur menyutradarai: rencana, produksi, revisi, studi referensi |
-| `references/studies.md` | Studi gerak, alur Blender → EffectCraft, contoh MIC 2 V2, karakter |
-| `references/camera.md` | Kamera, fokus, kalibrasi EffectCraft |
+| `references/studies.md` | Studi gerak dan pilihan alat |
+| `references/camera.md` | Kamera, fokus, blocking terukur |
 | `scripts/lens.py` | Hitung bidang pandang dan toleransi fokus |
 | `agents/openai.yaml` | Metadata Codex/OpenAI |
 

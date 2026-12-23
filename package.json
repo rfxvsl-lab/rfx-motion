@@ -1,1 +1,1 @@
-{"name":"rfx-motion","version":"2.0.0","description":"RFX Motion Direction skill for AI agents","bin":{"rfx-motion":"bin/cli.js"},"files":["bin","skills","README.md"],"license":"MIT"}
+{"name":"rfx-motion","version":"3.0.0","description":"RFX Motion Direction skill for AI agents","bin":{"rfx-motion":"bin/cli.js"},"files":["bin","skills","README.md"],"license":"MIT"}
