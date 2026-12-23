@@ -98,8 +98,8 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | File | Isi |
 |---|---|
 | `SKILL.md` | Alur menyutradarai: rencana, produksi, revisi, studi referensi |
-| `references/studies.md` | Studi gerak dan pilihan alat |
-| `references/camera.md` | Kamera, fokus, blocking terukur |
+| `references/studies.md` | Studi gerak, alur Blender → EffectCraft, contoh MIC 2 V2, karakter |
+| `references/camera.md` | Kamera, fokus, kalibrasi EffectCraft |
 | `scripts/lens.py` | Hitung bidang pandang dan toleransi fokus |
 | `agents/openai.yaml` | Metadata Codex/OpenAI |
 
