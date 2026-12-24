@@ -101,6 +101,7 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | `SKILL.md` | Alur menyutradarai: rencana, produksi, revisi, studi referensi |
 | `references/studies.md` | Studi gerak dan pilihan alat |
 | `references/camera.md` | Kamera, fokus, blocking terukur |
+| `references/artcraft.md` | PhotoCraft, VectorCraft, SoundCraft, FilmCraft, DesignCraft: kapan dipakai, serah terima, jebakan teruji, setelan MCP |
 | `scripts/lens.py` | Hitung bidang pandang dan toleransi fokus |
 | `agents/openai.yaml` | Metadata Codex/OpenAI |
 

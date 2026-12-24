@@ -1,6 +1,6 @@
 ---
 name: direct-rfx-motion
-description: Gunakan untuk menyutradarai, merancang, membuat, atau mengkritik animasi 3D, motion graphics bergaya After Effects, iklan produk, dan video sinematik. Gunakan Blender untuk aset 3D statis dan EffectCraft untuk seluruh timeline, kamera, compositing, audio serta ekspor. Terapkan juga pada storyboard, parallax, tipografi manual, kamera terukur dan revisi hasil generik atau AI slop. Gunakan juga untuk proyek selain RFX, termasuk produksi berulang untuk klien yang sama: pengukuran referensi, STYLE.md per klien, template terkunci, loop QA hook-first dan cek pra-posting terukur.
+description: Gunakan untuk menyutradarai, merancang, membuat, atau mengkritik animasi 3D, motion graphics bergaya After Effects, iklan produk, dan video sinematik. Gunakan Blender untuk aset 3D statis dan EffectCraft untuk seluruh timeline, kamera, compositing serta ekspor. Gunakan PhotoCraft, VectorCraft, SoundCraft, FilmCraft dan DesignCraft dari ArtCraft untuk retouch, lettering, mixing, potongan video dan materi cetak. Terapkan juga pada storyboard, parallax, tipografi manual, kamera terukur dan revisi hasil generik atau AI slop. Gunakan juga untuk proyek selain RFX, termasuk produksi berulang untuk klien yang sama: pengukuran referensi, STYLE.md per klien, template terkunci, loop QA hook-first dan cek pra-posting terukur.
 ---
 
 # RFX Motion Direction
@@ -8,7 +8,7 @@ description: Gunakan untuk menyutradarai, merancang, membuat, atau mengkritik an
 **Edisi 03 · 23 Desember 2026**  
 Panduan mandiri untuk motion graphics, iklan pendek dan sinematografi 3D. Gunakan di repositori sebagai panduan produksi atau simpan sebagai `direct-rfx-motion/SKILL.md` untuk lingkungan yang mendukung format skill. Edisi ini menambah lapisan sistem produksi berulang di atas penyutradaraan yang sama: pengukuran referensi, gaya klien yang dikunci tertulis, template dari edit master, loop QA dan cek pra-posting terukur.
 
-[Alur produksi](#alur-produksi-rfx) · [Sistem produksi berulang](#sistem-produksi-berulang) · [Contoh MIC 2 V2](#contoh-teruji-dari-mic-2-v2) · [Studi visual](#sembilan-studi-visual) · [Kamera](#kamera-dan-fokus) · [Kalkulator](#lampiran-kalkulator-python-3)
+[Alur produksi](#alur-produksi-rfx) · [Alat ArtCraft](references/artcraft.md) · [Sistem produksi berulang](#sistem-produksi-berulang) · [Contoh MIC 2 V2](#contoh-teruji-dari-mic-2-v2) · [Studi visual](#sembilan-studi-visual) · [Kamera](#kamera-dan-fokus) · [Kalkulator](#lampiran-kalkulator-python-3)
 
 > Contoh pemakaian — Gunakan `$direct-rfx-motion` untuk membuat preview vertikal tiga detik. Telunjuk menaikkan fader dan fokus berpindah ke skala nol. Pertahankan audio yang disetujui dan pastikan timing masih bisa diedit setelah proyek dibuka kembali.
 
@@ -21,10 +21,18 @@ Mulai dari keputusan yang terlihat di layar. Deskripsikan apa yang diinginkan to
 | Tahap | Pekerjaan | Hasil |
 |---|---|---|
 | Blender | Modelkan bagian yang terlihat, atur skala, titik putar, pose dasar, UV, material dan tekstur. Simpan detail permukaan ke tekstur bila perlu. | Sumber `.blend` statis dan aset `.glb` terpisah untuk bagian yang bergerak sendiri |
+| PhotoCraft, VectorCraft | Bila dibutuhkan, retouch dan masking gambar, lettering, logo dan ikon. | PNG transparan dan SVG, beserta sumber berlayer |
+| SoundCraft | Bila dibutuhkan, mixing VO, musik, ambience dan foley. | WAV per stem atau satu mix, beserta sesi `.scraft` |
 | EffectCraft | Impor model ke komposisi Advanced 3D. Atur blocking, kamera, fokus, cahaya dinamis, bayangan, animasi, kurva, tipografi, transisi, efek dan audio di timeline. | Proyek `.ecproj` dengan layer dan keyframe yang bisa disunting |
 | Pemeriksaan | Buka ulang proyek dari folder lain, ubah satu keyframe pada salinan, periksa dampaknya, lalu ekspor dari proyek asli di EffectCraft. | Preview atau master sesuai brief, beserta sumber portabel bila diminta |
 
 Jangan merender seluruh shot di Blender lalu menjadikan urutan PNG atau video sebagai dasar animasi di EffectCraft. Saat timing, framing, fokus atau suara berubah, revisi langsung di `.ecproj`. Kembali ke Blender hanya saat asetnya perlu berubah. Gunakan Remotion jika diminta secara khusus.
+
+FilmCraft hanya untuk memotong atau menggabungkan master yang sudah selesai. DesignCraft untuk poster dan materi cetak dari aset yang sama. Baca [Alat ArtCraft](references/artcraft.md) sebelum memakai salah satunya. Tiga aturan serah terima yang paling sering menentukan hasil:
+
+- Dari PhotoCraft serahkan PNG, bukan PSD atau `.pcraft`. Impor langsung bisa memberi pinggiran putih, menghilangkan grading, atau menurunkan resolusi tanpa pesan galat.
+- Tulis waktu SoundCraft sebagai teks seperti `"0:32.600"`. Angka polos dibaca sebagai sampel.
+- Status sukses dari CLI atau MCP bukan bukti hasil. Buka gambar atau ukur suaranya setelah setiap serah terima.
 
 Sebelum membuat shot lengkap, baca [Alur kerja Blender dan EffectCraft](#alur-kerja-blender-dan-effectcraft) dan uji bagian tersulit selama 2–3 detik. Jika ada kendala impor atau ekspor, jelaskan batas yang teruji. Pertahankan timeline di EffectCraft dan kerjakan bagian yang masih bisa diselesaikan.
 
