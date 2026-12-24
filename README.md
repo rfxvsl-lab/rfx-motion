@@ -31,7 +31,7 @@
 npx github:rfxvsl-lab/rfx-motion
 ```
 
-Satu perintah masang ke **Codex · Claude · Agents · Cursor** sekaligus. Nggak perlu clone, nggak perlu copy manual.
+Satu perintah masang dua skill, `direct-rfx-motion` dan `poster-tipografis`, ke **Codex · Claude · Agents · Cursor** sekaligus. Nggak perlu clone, nggak perlu copy manual.
 
 <details>
 <summary><b>Target satu agent saja</b></summary>
@@ -64,6 +64,7 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | `$` | `$direct-rfx-motion rancang shot iklan 15 detik` | Codex |
 | `@` | `@direct-rfx-motion kritik animasi ini` | mention file/skill |
 | `/` | `/direct-rfx-motion storyboard prewedding` | slash command |
+| `/` | `/poster-tipografis feed promo 4:5` | poster yang hurufnya jadi bintang |
 
 </td>
 <td width="180"><img src="assets/robot.svg" width="170" alt="Robot sutradara"></td>
@@ -103,6 +104,10 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 | `references/camera.md` | Kamera, fokus, blocking terukur |
 | `scripts/lens.py` | Hitung bidang pandang dan toleransi fokus |
 | `agents/openai.yaml` | Metadata Codex/OpenAI |
+
+### 🔠 `poster-tipografis`
+
+Untuk poster, feed, thumbnail dan key visual. Isinya enam teknik huruf (tembus badan, script menabrak, huruf jadi benda, foto di dalam huruf, keluar bingkai, huruf gelembung), susunan lapisan, pasangan font bebas lisensi, palet, kode Python untuk memanjangkan huruf tanpa merusak tebalnya, dan daftar periksa sebelum kirim.
 
 <table>
 <tr>
