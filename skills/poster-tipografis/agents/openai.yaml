@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poster Tipografis"
+  short_description: "Poster dan feed dengan huruf sebagai gambar utama"
+  default_prompt: "Gunakan $poster-tipografis untuk merancang poster yang hurufnya jadi bintang, lalu periksa keterbacaan, wajah dan fakta sebelum dikirim."
