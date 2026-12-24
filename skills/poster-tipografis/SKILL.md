@@ -1,11 +1,30 @@
 ---
 name: "poster-tipografis"
-description: "Gunakan saat membuat poster, feed, thumbnail atau key visual yang hurufnya jadi bintang, misalnya huruf raksasa tertembus orang, outline tembus, script menabrak sans, atau lettering buatan manusia."
+description: "Gunakan saat membuat poster, iklan feed, thumbnail atau key visual yang hurufnya jadi bintang, dengan tujuan dan urutan baca yang jelas, misalnya huruf raksasa tertembus orang, outline tembus, script menabrak sans, atau lettering buatan manusia."
 ---
 
 # Poster tipografis
 
 Huruf adalah gambar utama. Foto, warna dan ornamen melayani huruf. Hasilnya harus terasa disusun orang, bukan template dengan font besar.
+
+## Tentukan tujuan dan urutan baca
+
+Kerjakan ini sebelum memilih gaya. Tulis empat baris:
+
+1. **Tujuan tunggal.** Bikin orang berhenti dan paham pesannya, atau menunjukkan isi dan harga penawaran. Pilih satu. Dua tujuan berarti dua poster.
+2. **Siapa dan di mana.** Iklan feed dilihat sekitar sedetik di layar kecil. Poster tempel dibaca lebih lama.
+3. **Urutan baca.** Beri nomor: pesan, ini apa, bukti atau isi, harga, tindakan. Ukuran dan kontras turun mengikuti nomor.
+4. **Peran tiap unsur.** Setiap foto, script dan ornamen harus menjawab "membantu nomor berapa?". Tidak ada jawabannya berarti dibuang.
+
+| Tujuan | Paling menonjol | Orang | Tindakan |
+|---|---|---|---|
+| Kenalkan pesan | Masalah dan jawabannya | Kecil, bereaksi pada pesan, sekitar sepertiga lebar | Satu tombol, ditunjuk oleh bentuk huruf |
+| Jual isi paket | Jumlah dan daftar isinya | Menatap atau menunjuk ke daftar | Harga di samping tombol |
+| Angkat tokoh | Wajah dan namanya | Besar, di tengah | Tanggal atau akun |
+
+- Gerak huruf ikut memandu mata. Kaki K yang dipanjangkan lebih berguna bila berakhir sebagai panah ke tombol.
+- Arah tatapan atau telunjuk orang menuju informasi berikutnya, tidak keluar poster.
+- Gaya bagian atas dan bawah harus satu bahasa. Daftar isi disusun sebagai line-up huruf, bukan tabel antarmuka yang ditempel. Tiap baris penuh dari margin ke margin, ukuran mengikuti nilai yang nyata, dan setiap nama tetap terbaca.
 
 ## Mulai dari satu kalimat
 
@@ -49,7 +68,7 @@ Dari bawah ke atas:
 - Meninggikan huruf berarti memanjangkan batangnya, bukan menskalakan seluruh huruf. Garis mendatar harus tetap setebal aslinya. Pakai kode di bawah.
 - Baris yang lebih pendek diratakan dengan melebarkan satu huruf, paling aman O, bukan merenggangkan spasi.
 - Satu gerak huruf yang disengaja per poster. Lebih dari itu saling berebut.
-- Ubah script menjadi satu bentuk gabungan supaya sambungannya bersih.
+- Ubah script menjadi satu bentuk gabungan supaya sambungannya bersih. Periksa huruf besarnya, karena Q pada Mr Dafoe terbaca seperti angka 2.
 
 ## Orang dan foto
 
@@ -109,7 +128,8 @@ def judul(font, teks, x0, x1, dasar, tinggi, celah, melar=None):
         jepit = lambda v: min(max(v, 0), 1)
         def T(q):
             gx = q[0] - kiri + dw * jepit(((q[0] - kiri) / w - .5) / .3 + .5)
-            gy = q[1] + dh * jepit((q[1] - cap / 2) / (cap * .08) + .5)
+            # lebih pendek dari aslinya: skala biasa, supaya G dan K tidak terlipat
+            gy = q[1] + dh * jepit((q[1] - cap / 2) / (cap * .08) + .5) if dh >= 0 else q[1] * tinggi / k / cap
             return (x + gx * k, dasar - gy * k)
         r = DecomposingRecordingPen(gs); gs[cm[ord(c)]].draw(r)
         p = SVGPathPen(gs)
@@ -135,7 +155,7 @@ Ukuran awal feed: 1080 × 1350, ekspor 2160 × 2700. Untuk cetak pakai CMYK dan 
 
 ## Periksa sebelum kirim
 
-1. Kecilkan ke lebar 200 px. Judul masih terbaca dan bentuknya masih menarik.
+1. Kecilkan ke lebar 200 px, lalu buramkan. Yang muncul lebih dulu harus nomor satu di urutan baca, disusul tindakan. Kalau wajah yang menang padahal tujuannya pesan, kecilkan orangnya.
 2. Lihat setiap huruf dari dekat: tidak ada kaki hilang, sudut patah atau tebal yang berubah.
 3. Wajah bebas, script kontras di seluruh panjangnya, tidak ada elemen yang bertabrakan tanpa sengaja.
 4. Tutup judul. Kalau sisanya bisa dipakai merek lain tanpa berubah, idenya belum cukup khusus.

@@ -107,7 +107,7 @@ Di agent mana pun, panggil skill-nya pakai tag favoritmu:
 
 ### 🔠 `poster-tipografis`
 
-Untuk poster, feed, thumbnail dan key visual. Isinya enam teknik huruf (tembus badan, script menabrak, huruf jadi benda, foto di dalam huruf, keluar bingkai, huruf gelembung), susunan lapisan, pasangan font bebas lisensi, palet, kode Python untuk memanjangkan huruf tanpa merusak tebalnya, dan daftar periksa sebelum kirim.
+Untuk poster, feed, thumbnail dan key visual. Mulai dari tujuan iklan dan urutan baca, baru gaya. Isinya juga enam teknik huruf (tembus badan, script menabrak, huruf jadi benda, foto di dalam huruf, keluar bingkai, huruf gelembung), susunan lapisan, pasangan font bebas lisensi, palet, kode Python untuk memanjangkan huruf tanpa merusak tebalnya, dan daftar periksa sebelum kirim.
 
 <table>
 <tr>
